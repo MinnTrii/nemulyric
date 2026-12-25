@@ -1,0 +1,789 @@
+00:00:00,560 --> 00:00:06,378
+Hello, today I will guide you through
+
+00:00:03,468 --> 00:00:08,269
+lesson 7 on the trend of compositional changes and
+
+00:00:06,378 --> 00:00:09,689
+some properties of compounds in a period.
+
+00:00:09,689 --> 00:00:14,509
+First, we will learn about the
+
+00:00:11,820 --> 00:00:17,368
+composition of the upside and outside hydroxide groups.
+
+00:00:14,509 --> 00:00:20,189
+We already learned about upside and outside hydroxide
+
+00:00:17,368 --> 00:00:23,339
+in middle school, but I
+
+00:00:20,189 --> 00:00:25,560
+will remind you again. An upside hydroxide is a
+
+00:00:23,339 --> 00:00:31,500
+compound of two elements, one of which
+
+00:00:25,559 --> 00:00:34,558
+is oxygen, for example, Na2O, SO3,
+
+00:00:31,500 --> 00:00:37,799
+or CO2. The upside and outside hydroxide groups are divided
+
+00:00:34,558 --> 00:00:40,320
+into two categories: side and side. We will
+
+00:00:37,799 --> 00:00:42,238
+learn about the side and outside hydroxide groups later. It depends on the other element.
+
+00:00:40,320 --> 00:00:43,878
+It belongs to the metal or non-metal group.
+
+00:00:42,238 --> 00:00:48,209
+For example,
+
+00:00:43,878 --> 00:00:51,988
+Na2O is a metal, so it's
+
+00:00:48,210 --> 00:00:54,088
+classified as an oxide.
+
+00:00:54,088 --> 00:01:00,149
+SO3 is a metal, so
+
+00:00:58,109 --> 00:01:03,989
+it's classified as an
+
+00:01:00,149 --> 00:01:05,939
+oxide. CO is a
+
+00:01:03,988 --> 00:01:09,329
+metal, so it's classified as a non-metal.
+
+00:01:05,939 --> 00:01:11,879
+Regarding the two outside hydroxide groups,
+
+00:01:09,329 --> 00:01:15,799
+well, the two outside hydroxide groups are compounds
+
+00:01:11,879 --> 00:01:21,119
+containing colored groups. I understand, but I see NaOH.
+
+00:01:15,799 --> 00:01:23,039
+CaOH2 or O2S twice –
+
+00:01:21,120 --> 00:01:25,200
+this might seem a bit strange to you, but it's
+
+00:01:23,040 --> 00:01:28,440
+usually written as
+
+00:01:25,200 --> 00:01:31,379
+H2SO4. Or for example, here, OH CAOH
+
+00:01:28,439 --> 00:01:34,980
+twice, we also know it as
+
+00:01:31,379 --> 00:01:36,780
+H2CO3, and we have to do the math ourselves,
+
+00:01:34,980 --> 00:01:40,320
+so these are called the
+
+00:01:36,780 --> 00:01:42,510
+two angles xOy. Similarly, the acid
+
+00:01:40,319 --> 00:01:46,109
+size is also divided into two groups:
+
+00:01:42,510 --> 00:01:48,600
+firstly, acids,
+
+00:01:46,109 --> 00:01:50,189
+depending on the element. The remaining elements, whether metals
+
+00:01:48,599 --> 00:01:54,209
+or nonmetals, are also classified into two
+
+00:01:50,189 --> 00:01:55,709
+groups. For example, fruits and meat, Na2O is classified
+
+00:01:54,209 --> 00:01:57,959
+as a group like hair after
+
+00:01:55,709 --> 00:02:01,649
+a meal, or the corresponding website
+
+00:01:57,959 --> 00:02:04,228
+is NaOH, which I would classify as a group like SO3.
+
+00:02:01,650 --> 00:02:06,780
+For example, SO3 is classified as an acid. I wish I hadn't
+
+00:02:04,228 --> 00:02:09,340
+misread it, so the two angles of
+
+00:02:06,780 --> 00:02:12,969
+rotation might have been H2SO4,
+
+00:02:09,340 --> 00:02:14,159
+but it's in the acid group. That's about the acid size and the two
+
+00:02:12,969 --> 00:02:16,949
+angles after that.
+
+00:02:14,159 --> 00:02:20,289
+Let me reiterate that
+
+00:02:16,949 --> 00:02:22,929
+elements belong to
+
+00:02:20,289 --> 00:02:25,299
+many different groups, and the highest valence
+
+00:02:22,930 --> 00:02:28,629
+of the elements in group A is...  A
+
+00:02:25,300 --> 00:02:31,030
+compound with oxygen will increase from 1 to 7.
+
+00:02:28,628 --> 00:02:34,239
+Going from left to right, simply put, the
+
+00:02:34,239 --> 00:02:40,890
+valence of an element corresponds to its group. For example,
+
+00:02:37,830 --> 00:02:44,739
+it belongs to group 1A, so it has a valence of 1.
+
+00:02:40,889 --> 00:02:47,679
+Similarly, Mg belongs to group 2A, so it has a
+
+00:02:44,739 --> 00:02:49,329
+valence of 2. Air belongs to group 3A, so it has a
+
+00:02:47,680 --> 00:02:52,260
+valence of 3. Water increases gradually, so if it
+
+00:02:49,329 --> 00:02:55,719
+belongs to group 7A, it will have a valence of
+
+00:02:52,259 --> 00:02:58,419
+39. The highest valence repeats itself,
+
+00:02:55,719 --> 00:03:01,049
+causing the components to
+
+00:02:58,419 --> 00:03:04,238
+repeat in a
+
+00:03:01,049 --> 00:03:09,379
+new cycle. For example, look here: In
+
+00:03:04,239 --> 00:03:12,620
+cycle 2, we have 2 O3, b2O, 3,
+
+00:03:09,379 --> 00:03:14,569
+2O5, and then the cycle
+
+00:03:12,620 --> 00:03:18,020
+repeats. For example, look here: In cycle 2,
+
+00:03:14,569 --> 00:03:21,349
+we have Na2O. We have
+
+00:03:18,020 --> 00:03:22,850
+Y2O, so we have Na2O. We
+
+00:03:21,349 --> 00:03:25,549
+can clearly see that the components
+
+00:03:22,849 --> 00:03:26,829
+repeat. There are
+
+00:03:25,550 --> 00:03:30,920
+two beneficial elements,
+
+00:03:26,830 --> 00:03:33,469
+for example, here. This is...  N2O lasts for years, and
+
+00:03:30,919 --> 00:03:35,419
+the days they have B2 are 4 years old,
+
+00:03:33,469 --> 00:03:38,270
+but it's clear that the German composition
+
+00:03:35,419 --> 00:03:39,919
+repeats cyclically. That's
+
+00:03:38,270 --> 00:03:42,469
+about the website's composition, and the two batches are
+
+00:03:39,919 --> 00:03:44,809
+wrong, so later it will be similar.
+
+00:03:42,469 --> 00:03:48,770
+For example, other Rio also have
+
+00:03:44,810 --> 00:03:52,069
+NaOH, or they have H2, CO3, and below there
+
+00:03:48,770 --> 00:03:54,430
+is H2S, O3. With the type of
+
+00:03:55,780 --> 00:04:00,949
+elemental composition, Gia Lam belongs to group 3A, and the
+
+00:03:58,729 --> 00:04:03,019
+elements above all belong to group 6A of the
+
+00:04:00,949 --> 00:04:05,569
+table. Hoang Viet's chemical formula
+
+00:04:03,020 --> 00:04:08,360
+of Australia size or website corresponds to the
+
+00:04:05,569 --> 00:04:10,650
+highest valence of the two elements above.
+
+00:04:08,360 --> 00:04:13,710
+We will see which time the prisoners
+
+00:04:10,650 --> 00:04:15,960
+will know that it is honest because it
+
+00:04:13,710 --> 00:04:18,750
+belongs to group 3A, so it will have a valence of 3,
+
+00:04:15,960 --> 00:04:21,000
+and therefore, even though it belongs to group 3, it is a
+
+00:04:18,750 --> 00:04:23,730
+metallic element, and the two tires corresponding
+
+00:04:21,000 --> 00:04:25,699
+to it will have a flat shape, and from that we
+
+00:04:23,730 --> 00:04:28,410
+will know as follows:
+
+00:04:25,699 --> 00:04:31,620
+first, the rotation angle, we
+
+00:04:28,410 --> 00:04:33,900
+know that you have a valence of 3, then this one
+
+00:04:31,620 --> 00:04:36,959
+has a valence of 3, how much is it in the
+
+00:04:33,899 --> 00:04:39,000
+clouds?  This third day's coefficient has a
+
+00:04:36,959 --> 00:04:43,409
+valence of 2, with the multiplication factor transferred here. Your coefficient,
+
+00:04:39,000 --> 00:04:45,360
+number 2, regarding the angle used from rain, it's ga2o 312,
+
+00:04:43,410 --> 00:04:47,430
+then there's a rotating dark group.
+
+00:04:45,360 --> 00:04:50,699
+It's written in flying form, but you
+
+00:04:47,430 --> 00:04:52,709
+'ll clearly see the approach and violence for the
+
+00:04:50,699 --> 00:04:57,329
+OH group. Your valence is 1, but diagonally,
+
+00:04:52,709 --> 00:04:58,699
+we have ga11, what is this? It has a valence of 3,
+
+00:04:57,329 --> 00:05:01,709
+naturally pulling us here
+
+00:04:58,699 --> 00:05:04,050
+all 3 times, that's how the
+
+00:05:01,709 --> 00:05:06,810
+element is written. Next is the 7
+
+00:05:04,050 --> 00:05:09,480
+elements, selenium, the element will go up, this is
+
+00:05:06,810 --> 00:05:12,189
+correct, group 6A, what time will it have a valence? Hey,
+
+00:05:09,480 --> 00:05:15,120
+it's a gaseous element, when it goes up, or
+
+00:05:12,189 --> 00:05:18,189
+its website will have what form? The
+
+00:05:15,120 --> 00:05:21,040
+rotation angle seems new, this is only
+
+00:05:18,189 --> 00:05:22,779
+6.000, pulling down outside. This Friday's
+
+00:05:21,040 --> 00:05:25,660
+conversation is good, but it will be below
+
+00:05:22,779 --> 00:05:29,109
+this point, number 2, number 2, number 6, yesterday's easy question,
+
+00:05:25,660 --> 00:05:32,110
+sister, if it's still spo3, then this
+
+00:05:29,110 --> 00:05:33,729
+is a wrong reading, it goes back to the website,
+
+00:05:32,110 --> 00:05:35,800
+because this guy is a gaseous element, when the
+
+00:05:33,728 --> 00:05:40,199
+name or middle name will have the form
+
+00:05:35,800 --> 00:05:43,079
+of acid.  People will know that H2SO4
+
+00:05:40,199 --> 00:05:45,400
+is the answer to number one.
+
+00:05:43,079 --> 00:05:48,029
+Next, we will learn about the
+
+00:05:45,399 --> 00:05:51,519
+properties of sulfur and hydroxides.
+
+00:05:48,029 --> 00:05:53,829
+First, let's talk about cyclones. In
+
+00:05:51,519 --> 00:05:56,680
+a period, as the nuclear charge increases, the
+
+00:05:53,829 --> 00:05:59,379
+volatility
+
+00:05:56,680 --> 00:06:01,810
+tends to increase, while the buoyancy tends to
+
+00:05:59,379 --> 00:06:03,788
+decrease.
+
+00:06:01,810 --> 00:06:08,410
+Simply put, in a period, from left to
+
+00:06:03,788 --> 00:06:12,789
+right, the volatility increases and the buoyancy decreases. For example,
+
+00:06:08,410 --> 00:06:17,600
+let me show you the
+
+00:06:12,790 --> 00:06:21,290
+group of cyclones: 2 mg, Al2O3, SO2,
+
+00:06:17,600 --> 00:06:25,030
+B2O5, SO3, Cl2O7. To let us know
+
+00:06:21,290 --> 00:06:27,439
+that from left to right, buoyancy decreases.
+
+00:06:25,029 --> 00:06:29,929
+The ones at the top of the list
+
+00:06:27,439 --> 00:06:32,629
+will be the most volatile. That is, in a
+
+00:06:29,930 --> 00:06:35,449
+period of 3 billion, Na2O will have the
+
+00:06:32,629 --> 00:06:38,779
+strongest volatility, and from left to right, the volatility
+
+00:06:38,779 --> 00:06:44,569
+will be the strongest. That only increases,
+
+00:06:40,550 --> 00:06:47,180
+and the strongest one is
+
+00:06:44,569 --> 00:06:50,389
+Cl2O7. Here we have Cl2O7, which will have the strongest volatility.
+
+00:06:47,180 --> 00:06:52,759
+And let's look at these two at the
+
+00:06:50,389 --> 00:06:54,949
+top.  So it has properties. Now, those
+
+00:06:52,759 --> 00:06:57,589
+guys standing behind still use this method. The
+
+00:06:54,949 --> 00:07:00,409
+one holding Al2O3 vertically,
+
+00:06:57,589 --> 00:07:03,939
+intermediate between the two, has the Al2O3 rank and
+
+00:07:00,410 --> 00:07:06,380
+the width, especially since it has
+
+00:07:03,939 --> 00:07:10,348
+some illustrative equations about its
+
+00:07:06,379 --> 00:07:12,598
+properties. Now, I see that you're using
+
+00:07:10,348 --> 00:07:15,269
+this as follows: first, the mother calculates the
+
+00:07:12,598 --> 00:07:17,098
+characteristic reaction of yours
+
+00:07:15,269 --> 00:07:21,299
+with substances opposite to itself, which
+
+00:07:17,098 --> 00:07:24,209
+is reacting with acids. For example, Na2O at
+
+00:07:21,300 --> 00:07:26,788
+0.75 will react with acids.
+
+00:07:24,209 --> 00:07:30,418
+It reacts with HCl to produce
+
+00:07:26,788 --> 00:07:32,908
+NaCl + water, while Cl2O at 7 is a
+
+00:07:30,418 --> 00:07:37,318
+strong acid, so it reacts with
+
+00:07:32,908 --> 00:07:40,589
+its opposite substance and with Pi, which is NaOH, to
+
+00:07:37,319 --> 00:07:43,169
+produce NaClO4 + water.
+
+00:07:40,589 --> 00:07:45,060
+These Al2O3 substances have both acidic and
+
+00:07:43,168 --> 00:07:48,299
+neutral properties, so they
+
+00:07:45,060 --> 00:07:50,490
+react with both acids and bases.
+
+00:07:48,300 --> 00:07:53,098
+Al2O3 reacts
+
+00:07:50,490 --> 00:07:57,538
+with water, which is NaOH reacting with water,
+
+00:07:53,098 --> 00:07:59,399
+giving NaOH at 1M, and Al2O3 also...
+
+00:07:57,538 --> 00:08:01,439
+Archimedes' principle of repulsion: Because it is
+
+00:07:59,399 --> 00:08:06,649
+amphoteric, it reacts with both.
+
+00:08:01,439 --> 00:08:06,649
+It uses HCl, AlCl3 solution, and a few other substances.
+
+00:08:07,250 --> 00:08:14,519
+Regarding the two rotation angles, it's like that.
+
+00:08:11,439 --> 00:08:16,990
+Studying specifically in increasing order of multiplication, the
+
+00:08:14,519 --> 00:08:19,629
+properties of the two cyclones tend to increase in
+
+00:08:16,990 --> 00:08:21,720
+their calmness and flight, while decreasing in
+
+00:08:19,629 --> 00:08:24,159
+intensity. For example,
+
+00:08:21,720 --> 00:08:27,880
+we know from the morning that we have to calculate the
+
+00:08:24,160 --> 00:08:30,580
+base, reducing the properties of silver. And earlier
+
+00:08:27,879 --> 00:08:32,830
+we also knew that Na2O
+
+00:08:30,579 --> 00:08:35,468
+has extremely strong base properties, so the two
+
+00:08:32,830 --> 00:08:38,490
+rotation angles corresponding to it are NaOH, which also
+
+00:08:35,469 --> 00:08:41,050
+has strong flight properties. Similarly,
+
+00:08:38,490 --> 00:08:43,509
+Cl2O7, which we also knew earlier,
+
+00:08:41,049 --> 00:08:46,149
+has a bit of life-sustaining properties, and then the two rotation angles are
+
+00:08:43,509 --> 00:08:49,539
+HCl4, which also has
+
+00:08:46,149 --> 00:08:51,879
+very strong acidity. This Al2O3, in a
+
+00:08:49,539 --> 00:08:54,338
+special case, has intermediate
+
+00:08:51,879 --> 00:08:57,700
+acidity. It's said to have the same stability as
+
+00:08:54,339 --> 00:09:00,190
+AlOH3. It's
+
+00:08:57,700 --> 00:09:02,620
+called an amphoteric cyclones with a network. It has
+
+00:09:00,190 --> 00:09:05,050
+both acidic and
+
+00:09:02,620 --> 00:09:07,389
+hospital-like properties. Some illustrative reactions are
+
+00:09:05,049 --> 00:09:09,490
+similar.  The wrong combination in Da Nang encourages
+
+00:09:07,389 --> 00:09:12,529
+and the NaOH region. That's a strong base, so
+
+00:09:09,490 --> 00:09:16,009
+it will have an effect on its opposite substance, which
+
+00:09:12,529 --> 00:09:19,339
+is an acid. HCl
+
+00:09:16,009 --> 00:09:22,039
+can produce NaCl + water, while H3PO4 is
+
+00:09:19,340 --> 00:09:24,620
+a medium acid and it has acidic properties
+
+00:09:22,039 --> 00:09:27,679
+that will react with the baby. The effect on the
+
+00:09:24,620 --> 00:09:31,220
+islands will produce NH3PO4 + water.
+
+00:09:27,679 --> 00:09:33,589
+This time, AlOH3 is an
+
+00:09:31,220 --> 00:09:35,540
+intermediate, it's amphoteric, so it can
+
+00:09:33,590 --> 00:09:36,399
+react with both face and acid. It reacts with
+
+00:09:36,399 --> 00:09:42,980
+NaOH as a base. This
+
+00:09:40,039 --> 00:09:46,459
+reacts with HCl, which acid gives Gene A, A,
+
+00:09:42,980 --> 00:09:48,830
+LH4L, or below, it gives AlCl3 +
+
+00:09:46,460 --> 00:09:50,530
+with water. That's about the properties of the two
+
+00:09:48,830 --> 00:09:53,930
+substances
+
+00:09:50,529 --> 00:09:58,449
+number 2. Among the substances below, which one has the properties
+
+00:09:53,929 --> 00:10:02,019
+of processing? First, A. H2SO4, b. HCLO4, c.
+
+00:09:58,450 --> 00:10:05,210
+CH4, d. H2SO3.
+
+00:10:02,019 --> 00:10:09,328
+This will include elements such
+
+00:10:05,210 --> 00:10:11,519
+as S, Cl, I.
+
+00:10:09,328 --> 00:10:14,969
+This incident is like looking at the cream in the puffed rice cake
+
+00:10:11,519 --> 00:10:17,610
+; you will see it belongs to period 3 and it
+
+00:10:14,970 --> 00:10:20,759
+will be arranged in groups, for example, Bong
+
+00:10:17,610 --> 00:10:23,039
+A5.  A6 A7 in this order and
+
+00:10:20,759 --> 00:10:26,428
+we know that in a cycle from
+
+00:10:23,039 --> 00:10:28,618
+left to right, AK system because it
+
+00:10:26,428 --> 00:10:31,259
+comes out this one, it's the least service, it's the strongest,
+
+00:10:28,619 --> 00:10:33,869
+and it increases increasing increasing between rows,
+
+00:10:31,259 --> 00:10:37,409
+its pressure is the healthiest, is there
+
+00:10:33,869 --> 00:10:40,829
+any weakest one, but here we do sc72
+
+00:10:37,409 --> 00:10:45,139
+tornado, it's H2S O3, it's acidic,
+
+00:10:40,828 --> 00:10:48,448
+this meaning is also to choose the answer to the
+
+00:10:45,139 --> 00:10:50,539
+exam, mother of the thu and solution includes substances with
+
+00:10:48,448 --> 00:10:53,729
+increasing basicity, such as
+
+00:10:50,539 --> 00:10:57,078
+ABCD Da Nang, there are many or it is
+
+00:10:53,730 --> 00:10:59,308
+different, for example NaOH mgOH2 alOH3,
+
+00:10:57,078 --> 00:11:02,548
+but its elements are used including
+
+00:10:59,308 --> 00:11:05,249
+n a Mg and Al in the periodic table, you
+
+00:11:02,548 --> 00:11:07,528
+will see that this element is
+
+00:11:05,249 --> 00:11:10,649
+in the same period 2, we arrange it in
+
+00:11:07,528 --> 00:11:13,159
+this order Mg Ag, so we also know
+
+00:11:10,649 --> 00:11:15,389
+that from left to right, the strength decreases, the first one is the
+
+00:11:15,389 --> 00:11:20,000
+strongest, now it is the strongest, it decreases gradually to mg equals are
+
+00:11:17,730 --> 00:11:23,279
+PC, it is the most,
+
+00:11:20,000 --> 00:11:26,279
+arranged in increasing order like,
+
+00:11:23,279 --> 00:11:29,360
+from strongest to strongest, most numerous
+
+00:11:26,279 --> 00:11:33,539
+village il-2 burning after then  aloh3 times
+
+00:11:29,360 --> 00:11:36,680
+to mg is mgoh2 times and finally Na is the
+
+00:11:33,539 --> 00:11:40,230
+strongest in the table, NaOH
+
+00:11:36,679 --> 00:11:41,779
+and the physical arrangement and they are chosen Da
+
+00:11:40,230 --> 00:11:45,000
+Nang Nha
+
+00:11:41,779 --> 00:11:46,769
+next of the total quantities and
+
+00:11:45,000 --> 00:11:48,750
+properties also The chemical elements
+
+00:11:46,769 --> 00:11:50,189
+below do not change
+
+00:11:48,750 --> 00:11:55,049
+periodically with increasing atomic nuclear charge
+
+00:11:50,190 --> 00:11:58,350
+a metallic and nonmetallic properties B flying
+
+00:11:55,049 --> 00:12:00,120
+hydroxides C atomic mass
+
+00:11:58,350 --> 00:12:04,649
+outermost electron configuration of the
+
+00:12:00,120 --> 00:12:06,960
+atom If you before and today's lesson,
+
+00:12:04,649 --> 00:12:09,250
+but also know that some
+
+00:12:06,960 --> 00:12:11,710
+properties of the elements will not
+
+00:12:09,250 --> 00:12:14,789
+return, for example, go around all the
+
+00:12:11,710 --> 00:12:17,170
+accessories down below it or come back to
+
+00:12:14,789 --> 00:12:19,269
+it, the best that we have metallic and
+
+00:12:17,169 --> 00:12:20,279
+nonmetallic properties has this repetition, the periodic change
+
+00:12:20,279 --> 00:12:26,379
+flying also always see it, to
+
+00:12:24,639 --> 00:12:28,330
+save face If you haven't learned it yet, you also see
+
+00:12:26,379 --> 00:12:30,549
+that there is repetition, there is periodic change
+
+00:12:28,330 --> 00:12:34,360
+atomic mass is not at
+
+00:12:30,549 --> 00:12:37,359
+all of repetition, there is no mother here here
+
+00:12:34,360 --> 00:12:39,300
+we will choose the high table
+
+00:12:37,360 --> 00:12:41,620
+C
+
+00:12:39,299 --> 00:12:45,129
+with that is the whole content of today's lesson
+
+00:12:41,620 --> 00:12:46,600
+if this is good or you just subscribe to the
+
+00:12:45,129 --> 00:12:51,629
+Channel to follow  Follow more lectures!
+
+00:12:46,600 --> 00:12:51,629
+Bye Kem and see you again!
+
